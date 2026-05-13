@@ -1,0 +1,15 @@
+# SCA-STAGCN configuration for PEMS-BAY
+# Reproduces the main result reported in Table II of the paper.
+
+dataset: pems_bay
+data-dir: datasets
+levels: 2
+alpha: 0.3
+epochs: 100
+batch-size: 32
+lr: 0.0004
+weight-decay: 0.0001
+dropout: 0.1
+mae-weight: 0.05
+lambda-sc: 0.0
+seed: 66
